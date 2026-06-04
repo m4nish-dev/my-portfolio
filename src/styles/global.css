@@ -1,0 +1,333 @@
+/* ================= RESET ================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+  
+}
+h1, h2, h3 {
+  font-family: 'Playfair Display', serif;
+  letter-spacing: 0.5px;
+}
+
+/* ================= BODY ================= */
+body {
+  color: #2b2b2b;
+  overflow-x: hidden;
+  background: #f5efe6;
+}
+
+/* ================= BACKGROUND ================= */
+.background {
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(-45deg, #f5efe6, #e8dfd1, #d6ccc2, #f5efe6);
+  background-size: 400% 400%;
+  animation: gradientBG 12s ease infinite;
+  z-index: -1;
+}
+
+@keyframes gradientBG {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* ================= TYPOGRAPHY ================= */
+h1, h2, h3 {
+  color: #2b2b2b;
+}
+
+p {
+  color: #5c5c5c;
+}
+
+/* ================= BUTTONS ================= */
+.btn {
+  padding: 10px 22px;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-weight: 500;
+  border: none;
+}
+
+/* FILLED BUTTON (Brown Theme) */
+.btn-filled {
+  background: #3b2f2f;
+  color: #fff;
+}
+
+.btn-filled:hover {
+  background: #2a1f1f;
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(59, 47, 47, 0.3);
+}
+
+/* OUTLINE BUTTON */
+.btn-outline {
+  border: 1px solid #3b2f2f;
+  color: #3b2f2f;
+  background: transparent;
+}
+
+.btn-outline:hover {
+  background: #3b2f2f;
+  color: #fff;
+  transform: translateY(-3px);
+}
+
+/* ================= SCROLL ================= */
+html {
+  scroll-behavior: smooth;
+}
+
+/* ================= CURSOR GLOW ================= */
+.cursor-glow {
+  position: fixed;
+  width: 200px;
+  height: 200px;
+  background: radial-gradient(circle, rgba(120, 90, 60, 0.25), transparent 70%);
+  border-radius: 50%;
+  pointer-events: none;
+  transform: translate(-50%, -50%);
+  z-index: 0;
+  filter: blur(25px);
+}
+
+/* ================= SECTIONS ================= */
+.section {
+  border-bottom: 1px solid rgba(0,0,0,0.05);
+  padding: 80px 20px;
+}
+
+/* ================= CARDS ================= */
+.card {
+  background: rgba(255, 255, 255, 0.6);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(0,0,0,0.05);
+  border-radius: 18px;
+  padding: 25px;
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-8px) scale(1.02);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+}
+
+/* ================= GRID ================= */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+  margin-top: 30px;
+}
+
+/* ================= SCROLLBAR ================= */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f5efe6;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #b08968;
+  border-radius: 10px;
+}
+
+/* ================= TEXT SELECTION ================= */
+::selection {
+  background: #b08968;
+  color: white;
+}
+/* PROJECT CARD */
+.project-card {
+  overflow: hidden;
+}
+
+/* IMAGE */
+.project-img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 15px;
+}
+
+/* BUTTON */
+.project-btn {
+  display: inline-block;
+  margin-top: 10px;
+  color: #b08968;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.project-btn:hover {
+  text-decoration: underline;
+}
+.project-card {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* TECH TAG */
+.tech {
+  font-size: 0.85rem;
+  color: #8b7355;
+}
+
+/* BUTTON */
+.project-btn {
+  margin-top: 10px;
+  color: #b08968;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.project-btn:hover {
+  text-decoration: underline;
+}
+section {
+  animation: fadeIn 1s ease;
+}
+/* CONTACT SECTION */
+.contact {
+  text-align: center;
+}
+
+/* Subtitle */
+.contact-sub {
+  margin-top: 10px;
+  color: #6b5e55;
+  font-size: 0.95rem;
+}
+
+/* Contact info */
+.contact-info {
+  margin-top: 15px;
+  font-size: 1.3rem;
+}
+
+.contact-info a {
+  color: #3b2f2f;
+  text-decoration: none;
+}
+
+.contact-info a:hover {
+  text-decoration: underline;
+}
+
+/* SOCIAL ICONS */
+.social-icons {
+  margin-top: 25px;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+/* ICON STYLE */
+.icon {
+  width: 45px;
+  height: 45px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  font-size: 1.2rem;
+  transition: 0.3s;
+  background: #fffaf3;
+  border: 1px solid rgba(0,0,0,0.05);
+}
+
+/* Hover effect */
+.icon:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+/* Optional colors */
+.github { background: #eee; }
+.linkedin { background: #0a66c2; color: white; }
+.mail { background: #ef4444; color: white; }
+.insta { background: #e1306c; color: white; }
+/* EDUCATION */
+.education {
+  max-width: 900px;
+  margin: auto;
+}
+
+.edu-container {
+  margin-top: 40px;
+}
+
+/* ITEM */
+.edu-item {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+/* LOGO */
+.edu-logo {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: #fffaf3;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  border: 1px solid rgba(0,0,0,0.05);
+}
+
+/* CONTENT */
+.edu-content h3 {
+  font-size: 1.3rem;
+}
+
+.edu-degree {
+  font-weight: 500;
+  margin-top: 5px;
+}
+
+.edu-date {
+  font-size: 0.9rem;
+  color: #8b7355;
+  margin: 5px 0;
+}
+
+.edu-content ul {
+  margin-top: 5px;
+  padding-left: 18px;
+}
+
+.edu-content li {
+  font-size: 0.9rem;
+  color: #5c5c5c;
+}
+
+/* DIVIDER */
+hr {
+  border: none;
+  border-top: 1px solid rgba(0,0,0,0.1);
+  margin: 25px 0;
+}
+
+.cursor-glow {
+  position: fixed;
+  width: 250px;
+  height: 250px;
+  background: radial-gradient(circle, rgba(176,137,104,0.25), transparent 70%);
+  border-radius: 50%;
+  pointer-events: none;
+  transform: translate(-50%, -50%);
+  z-index: 0;
+  filter: blur(40px);
+}
